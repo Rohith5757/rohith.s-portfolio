@@ -1,0 +1,88 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-dark: #050505;
+  --bg-light: #F4F4F4;
+  --text-light: #F5F5F5;
+  --text-dark: #0A0A0A;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: #050505;
+  color: #F5F5F5;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+body {
+  background-color: #050505;
+  color: #F5F5F5;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Signature Vibrant Gradient Pill Button matching reference video */
+.btn-gradient-pill {
+  background: linear-gradient(95deg, #6320EE 0%, #B5179E 48%, #F72585 74%, #FF7B00 100%);
+  box-shadow: 0 8px 30px rgba(181, 23, 158, 0.38);
+  transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.28s ease, filter 0.28s ease;
+}
+
+.btn-gradient-pill:hover {
+  transform: translateY(-2px) scale(1.03);
+  box-shadow: 0 14px 40px rgba(247, 37, 133, 0.55);
+  filter: brightness(1.07);
+}
+
+.btn-gradient-pill:active {
+  transform: translateY(0) scale(0.98);
+}
+
+/* Outlined Display Heading ("ABOUT ME") */
+.text-stroke-white {
+  color: transparent;
+  -webkit-text-stroke: 1.5px rgba(255, 255, 255, 0.85);
+}
+
+@media (min-width: 768px) {
+  .text-stroke-white {
+    -webkit-text-stroke: 2px rgba(255, 255, 255, 0.9);
+  }
+}
+
+/* Pause marquee on hover for usability */
+.marquee-wrapper:hover .marquee-track {
+  animation-play-state: paused;
+}
+
+/* Custom subtle scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #050505;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #2A2A2E;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #B5179E;
+}
